@@ -1,0 +1,10 @@
+﻿I'm sorry, but errors were detected in your script. Please correct the
+errors listed below, and try again.
+
+
+File "game/script.rpy", line 111: 'y' is not a keyword argument or valid child of the text statement.
+    text "[tooltip]" xalign 0.5 y align 0.5
+                                 ^
+
+Ren'Py Version: Ren'Py 8.5.4.26101301+nightly
+Tue Dec  1 09:28:33 2026
